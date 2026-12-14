@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Raghuram Nair</title>
-<meta name="claude:search" content="A one-page personal portfolio site for a senior technical program manager. Visitors read a career summary, headline impact figures, a horizontal career timeline, role-by-role experience, skills, education and contact details. Clean aluminium and black design with an orange accent, like a precision instrument. Also called an online resume, personal website or career profile.">
+<meta name="claude:search" content="A one-page personal portfolio site for a senior technical program manager. Visitors read a career summary, headline impact figures, a horizontal career timeline, role-by-role experience, an open-source project, skills, education and contact details. Clean aluminium and black design with an orange accent, like a precision instrument. Also called an online resume, personal website or career profile.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -37,6 +37,7 @@ nav .cta:hover{color:#fff}
 <b>Raghuram Nair</b>
 <a class="hide" href="#impact">Impact</a>
 <a class="hide" href="#experience">Experience</a>
+<a class="hide" href="#projects">Projects</a>
 <a class="hide" href="#skills">Skills</a>
 <a href="#contact" class="cta">Contact</a>
 </div></nav>
@@ -91,6 +92,56 @@ nav .cta:hover{color:#fff}
 <section id="experience"><div class="w">
 <h2>Programs that moved cost, revenue and speed</h2>
 <div id="jobs"></div>
+</div></section>
+
+<style>
+.proj{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:0;border:1px solid var(--line);background:var(--panel)}
+.proj .txt{padding:clamp(24px,4vw,40px)}
+.proj h3{font-size:clamp(24px,3vw,30px)}
+.proj .tag{color:var(--acc);font-weight:500;font-size:15px;margin:0 0 10px}
+.proj p.d{color:var(--mute);margin:14px 0 0;max-width:60ch}
+.proj ul{margin:20px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+.proj li{padding-inline-start:20px;position:relative}
+.proj li::before{content:"";position:absolute;left:0;top:.7em;width:8px;height:2px;background:var(--acc)}
+.proj .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.proj .links a{text-decoration:none;padding:11px 16px;border-radius:8px;font-weight:500;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+.proj .links a.p{background:var(--acc);color:#fff}
+.proj .links a.s{border:1px solid var(--line)}
+.proj .links a:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.flow{border-inline-start:1px solid var(--line);padding:clamp(24px,4vw,40px);display:grid;gap:8px;align-content:center}
+.flow div{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.flow div:last-child{border-bottom:0}
+.flow b{font-weight:500;color:var(--mute);font-size:13px}
+.flow span{font-weight:500}
+@media(max-width:820px){.proj{grid-template-columns:minmax(0,1fr)}.flow{border-inline-start:0;border-top:1px solid var(--line)}}
+</style>
+<section id="projects"><div class="w">
+<h2>Open-source work</h2>
+<article class="proj">
+<div class="txt">
+<p class="tag">GitHub · MIT licensed</p>
+<h3>TPM Playbook</h3>
+<p class="d">Every artifact a Technical Program Manager produces, from charter and work back plan to WPR, escalation and go/no-go, as a Claude skill, a reusable template and a worked example. All examples run on one realistic, fictional program with 12 VP-level teams.</p>
+<ul>
+<li>20 skills covering the full program lifecycle</li>
+<li>Work back plan calculator: need-by dates, float and critical path from a CSV plan</li>
+<li>RAID and dependency-margin report generator</li>
+<li>One consistent program story across status email, WPR, WBR, exec brief and postmortem</li>
+</ul>
+<div class="links">
+<a class="p" href="https://github.com/raghuramrnair4u/tpm-playbook">View on GitHub</a>
+<a class="s" href="https://github.com/raghuramrnair4u/tpm-playbook/blob/main/examples/keystone/work-back-plan.md">Sample work back plan</a>
+</div>
+</div>
+<div class="flow" aria-label="The weekly TPM operating rhythm in the playbook">
+<div><b>Monday</b><span>Dependency sync</span></div>
+<div><b>Tuesday</b><span>Work back plan re-run</span></div>
+<div><b>Wednesday</b><span>RAID review</span></div>
+<div><b>Thursday</b><span>WPR and WBR</span></div>
+<div><b>Friday</b><span>Status email</span></div>
+<div><b>Monthly</b><span>Steering committee brief</span></div>
+</div>
+</article>
 </div></section>
 
 <style>

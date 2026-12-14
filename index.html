@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raghuram Nair</title>
+<meta name="claude:search" content="A one-page personal portfolio site for a senior technical program manager. Visitors read a career summary, headline impact figures, a horizontal career timeline, role-by-role experience, skills, education and contact details. Clean aluminium and black design with an orange accent, like a precision instrument. Also called an online resume, personal website or career profile.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--ink:light-dark(#0c0c0d,#ececee);--mute:light-dark(#55575c,#9a9ca2);--line:light-dark(#c9cbcf,#2c2e32);--panel:light-dark(#f6f6f7,#1c1d20);--acc:#ff4f00}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Geist,system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+h1,h2,h3{font-weight:500;line-height:1.05;margin:0}
+a{color:inherit}
+.w{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+section{padding:clamp(48px,8vw,96px) 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:32px;max-width:22ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;gap:20px;height:60px;overflow-x:auto}
+nav b{font-weight:600;margin-inline-end:auto;white-space:nowrap}
+nav a{text-decoration:none;color:var(--mute);font-size:15px;white-space:nowrap;padding:10px 0}
+nav a:hover,nav a:focus-visible{color:var(--ink)}
+nav .cta{color:#fff;background:var(--acc);padding:8px 14px;border-radius:6px}
+nav .cta:hover{color:#fff}
+@media(max-width:640px){nav .hide{display:none}}
+</style>
+<nav><div class="w">
+<b>Raghuram Nair</b>
+<a class="hide" href="#impact">Impact</a>
+<a class="hide" href="#experience">Experience</a>
+<a class="hide" href="#skills">Skills</a>
+<a href="#contact" class="cta">Contact</a>
+</div></nav>
+
+<style>
+.hero{padding:clamp(40px,7vw,88px) 0 clamp(32px,5vw,56px)}
+.hero p.role{color:var(--acc);font-weight:500;margin:0 0 14px}
+.hero h1{font-size:clamp(36px,6vw,52px);max-width:18ch}
+.hero p.lede{font-size:clamp(17px,2vw,19px);color:var(--mute);max-width:62ch;margin:22px 0 0}
+.read{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:48px;border-top:2px solid var(--ink)}
+.read div{padding:16px 16px 0 0}
+.read strong{display:block;font-size:clamp(30px,4.4vw,48px);font-weight:500;line-height:1}
+.read span{display:block;color:var(--mute);font-size:14px;margin-top:8px;max-width:22ch}
+@media(max-width:720px){.read{grid-template-columns:repeat(2,minmax(0,1fr))}.read div{padding-bottom:16px}}
+.scale{position:relative;margin-top:56px;padding-top:44px}
+.scale .bar{height:2px;background:var(--ink);position:relative}
+.ticks{display:flex;justify-content:space-between;margin-top:6px;font-size:13px;color:var(--mute)}
+.seg{position:absolute;top:0;height:40px;border-inline-start:2px solid var(--ink);padding:0 8px;font-size:13px;line-height:1.25;color:var(--ink);overflow:hidden}
+.seg i{font-style:normal;color:var(--mute);display:block}
+.seg.now{border-color:var(--acc)}.seg.now::after{content:"";position:absolute;left:-7px;bottom:-8px;width:12px;height:12px;border-radius:50%;background:var(--acc)}
+@media(max-width:640px){.seg i{display:none}.seg{font-size:12px}}
+</style>
+<header class="hero"><div class="w">
+<p class="role">Senior Technical Program Manager · Amazon</p>
+<h1>I turn complex, cross-team programs into measurable business results.</h1>
+<p class="lede">Seventeen years across engineering and program leadership at Amazon, Nordstrom and Infosys — leading supply-chain, pricing, GenAI and data-platform programs from strategy to delivery, and translating technical trade-offs into decisions leaders can act on.</p>
+<div class="read" id="impact">
+<div><strong>$30M</strong><span>Middle-mile carrier savings at Amazon</span></div>
+<div><strong>~$50M</strong><span>Revenue in one year from ML-driven markdowns</span></div>
+<div><strong>~$30M</strong><span>Potential losses prevented on unsellable inventory</span></div>
+<div><strong>~30%</strong><span>Lower carrier cancellation rate</span></div>
+</div>
+<div class="scale" aria-label="Career timeline 2009 to 2026">
+<div id="segs"></div>
+<div class="bar"></div>
+<div class="ticks"><span>2009</span><span>2012</span><span>2015</span><span>2018</span><span>2021</span><span>2024</span><span>Now</span></div>
+</div>
+</div></header>
+
+<style>
+.job{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:16px 40px;padding:32px 0;border-top:1px solid var(--line)}
+.job:first-of-type{border-top:0;padding-top:0}
+.job .meta h3{font-size:21px}
+.job .meta p{margin:6px 0 0;color:var(--mute);font-size:15px}
+.job .meta .d{color:var(--acc);font-weight:500}
+.job ul{margin:0;padding:0;list-style:none;display:grid;gap:14px}
+.job li{padding-inline-start:20px;position:relative;max-width:70ch}
+.job li::before{content:"";position:absolute;left:0;top:.7em;width:8px;height:2px;background:var(--acc)}
+.job li b{font-weight:600}
+@media(max-width:720px){.job{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="experience"><div class="w">
+<h2>Programs that moved cost, revenue and speed</h2>
+<div id="jobs"></div>
+</div></section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:var(--line);border:1px solid var(--line)}
+.sk div{background:var(--panel);padding:24px}
+.sk h3{font-size:18px;margin-bottom:12px}
+.sk p{margin:0;color:var(--mute);font-size:15.5px}
+@media(max-width:800px){.sk{grid-template-columns:minmax(0,1fr)}}
+.edu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:56px}
+.edu div{border-top:2px solid var(--ink);padding-top:14px}
+.edu h3{font-size:19px}
+.edu p{margin:6px 0 0;color:var(--mute);font-size:15px}
+@media(max-width:640px){.edu{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="skills"><div class="w">
+<h2>Where I'm strongest</h2>
+<div class="sk" id="sk"></div>
+<div class="edu">
+<div><h3>M.S., Data Science</h3><p>Liverpool John Moores University · expected May 2027</p></div>
+<div><h3>B.Tech, Electronics &amp; Communication Engineering</h3><p>College of Engineering, Kerala, India · 2004</p></div>
+</div>
+</div></section>
+
+<style>
+#contact{background:var(--ink);color:var(--bg);border:0}
+#contact h2{color:var(--bg)}
+#contact p{color:color-mix(in srgb,var(--bg) 70%,var(--ink));max-width:56ch;margin:0 0 28px}
+.mail{display:inline-flex;align-items:center;gap:12px;flex-wrap:wrap}
+.mail a{background:var(--acc);color:#fff;text-decoration:none;padding:14px 20px;border-radius:8px;font-weight:500;font-size:17px;overflow-wrap:anywhere}
+.mail button{font:inherit;font-size:15px;background:transparent;color:var(--bg);border:1px solid color-mix(in srgb,var(--bg) 40%,var(--ink));padding:13px 18px;border-radius:8px;cursor:pointer;min-height:44px}
+.mail button:focus-visible,.mail a:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+footer{padding:28px 0;color:var(--mute);font-size:14px}
+</style>
+<section id="contact"><div class="w">
+<h2>Let's talk about your next program</h2>
+<p>Open to senior and principal TPM roles in supply chain, pricing, GenAI and data platforms. Based in the Seattle area, WA.</p>
+<div class="mail"><a href="mailto:raghuramrnair4u@gmail.com">raghuramrnair4u@gmail.com</a><button id="cp" type="button">Copy email</button></div>
+</div></section>
+<footer><div class="w">© 2026 Raghuram Nair</div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const start=2009,end=2027,span=end-start,pct=y=>((y-start)/span*100).toFixed(2)+'%';
+const segs=[
+{a:2009.8,b:2020.8,t:'Engineering',s:'Infosys · Nordstrom'},
+{a:2020.85,b:2021.9,t:'TPM',s:'Marketing'},
+{a:2021.95,b:2025.1,t:'Sr. TPM',s:'Price Systems'},
+{a:2025.2,b:2027,t:'Sr. TPM',s:'Amazon',now:1}];
+document.getElementById('segs').innerHTML=segs.map(g=>`<div class="seg${g.now?' now':''}" style="left:${pct(g.a)};width:calc(${pct(g.b)} - ${pct(g.a)})">${esc(g.t)}<i>${esc(g.s)}</i></div>`).join('');
+
+const jobs=[
+{r:'Sr. Technical Program Manager',c:'Amazon · Seattle, WA',d:'Mar 2025 – Present',p:[
+'<b>Middle-mile carrier supply:</b> Led a multi-phase program integrating planning, capacity and forecasting platforms to use late-available carrier supply — $30M in savings, ~30% fewer carrier cancellations and more accurate delivery promises.',
+'<b>GenAI builder productivity:</b> Led a program introducing MCP integration patterns, reusable context-building frameworks and system integrations so engineering teams deliver faster and more reliably.',
+'Set operational signals, guardrails and escalation paths that balance service protection against cost efficiency.',
+'Defined success metrics across customer promise, network stability and Cost per Box Handled (CpBH), and turned technical trade-offs into leadership narratives for the Weekly Program Review.']},
+{r:'Sr. Technical Program Manager — Price Systems',c:'Nordstrom · Seattle, WA',d:'Dec 2021 – Feb 2025',p:[
+'<b>Smart Markdown Tool:</b> Delivered a platform for data-informed price markdowns with scenario analysis, full-lifecycle planning and read-and-react capabilities, powered by machine learning — ~$50M in revenue in one fiscal year.',
+'<b>Unintentionally Unsellable Inventory Tool:</b> Built visibility into unsellable inventory using time-based salability metrics, preventing ~$30M in potential losses and adding $0.7M GMV and EBIT benefit in H1 2024.',
+'Presented end-to-end roadmaps and technical architecture across APIs and platform infrastructure.',
+'Drove alignment across engineering, product and operations, and surfaced high-risk areas early to shape resourcing and timelines.']},
+{r:'Technical Program Manager — Marketing Program',c:'Nordstrom · Seattle, WA',d:'Nov 2020 – Nov 2021',p:[
+'Published marketing and rewards data to the big-data platform for analytics, enabling sharper promotions and ~10% higher customer interaction.',
+'Designed event schemas and object models from business use cases, and modules that generate events from flat files.',
+'Set the framework for partner-team engagement: requirements, timelines, engineering and product decisions, and leadership connects.',
+'Introduced Agile practices and removed blockers to keep the team cohesive and productive.']},
+{r:'Engineering Lead and Engineer',c:'Nordstrom and Infosys · Seattle, WA',d:'Oct 2009 – Oct 2020',p:[
+'<b>High-impact launches:</b> Spearheaded the launch of Nordstrom\'s Nordy Club loyalty program and the migration of Nordstrom card deliverables from Nordstrom Bank to TD Bank.',
+'Led design and development across UI/UX, API definitions, backend systems and event-schema modelling.',
+'Built and ran data solutions on AWS (EC2, Lambda, Aurora) with PL/SQL and Python.',
+'Partnered with global teams, product managers and leadership through well-defined decision frameworks.']}];
+document.getElementById('jobs').innerHTML=jobs.map(j=>`<article class="job"><div class="meta"><h3>${esc(j.r)}</h3><p>${esc(j.c)}</p><p class="d">${esc(j.d)}</p></div><ul>${j.p.map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('');
+
+const sk=[
+{h:'Program leadership',p:'Strategic planning, product vision and strategy, cross-functional collaboration, risk management, stakeholder communication, conflict mediation, team building and mentoring.'},
+{h:'Domains',p:'Supply chain network planning, pricing and markdown systems, loyalty and marketing data, inventory health.'},
+{h:'Technical depth',p:'GenAI workflow automation and integration, ML platform integration, big-data implementation, system design, statistical analysis, AWS, PL/SQL and Python.'}];
+document.getElementById('sk').innerHTML=sk.map(s=>`<div><h3>${esc(s.h)}</h3><p>${esc(s.p)}</p></div>`).join('');
+
+const cp=document.getElementById('cp');
+cp.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('raghuramrnair4u@gmail.com');cp.textContent='Copied'}catch(e){cp.textContent='Select the address to copy'}setTimeout(()=>cp.textContent='Copy email',2000)});
+}
+</script>
+</body>
+</html>

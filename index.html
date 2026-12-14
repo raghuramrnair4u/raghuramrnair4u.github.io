@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Raghuram Nair</title>
-<meta name="claude:search" content="A one-page personal portfolio site for a senior technical program manager. Visitors read a career summary, headline impact figures, a horizontal career timeline, role-by-role experience, an open-source project, skills, education and contact details. Clean aluminium and black design with an orange accent, like a precision instrument. Also called an online resume, personal website or career profile.">
+<meta name="claude:search" content="A one-page personal portfolio site for a senior technical program manager. Visitors read a career summary, headline impact figures, a horizontal career timeline, role-by-role experience, an open-source project with a short overview video, skills, education and contact details. Clean aluminium and black design with an orange accent, like a precision instrument. Also called an online resume, personal website or career profile.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -113,10 +113,19 @@ nav .cta:hover{color:#fff}
 .flow div:last-child{border-bottom:0}
 .flow b{font-weight:500;color:var(--mute);font-size:13px}
 .flow span{font-weight:500}
+.vid{margin:0 0 28px}
+.vid video{display:block;width:100%;aspect-ratio:16/9;background:#141517;border:1px solid var(--line)}
+.vid figcaption{color:var(--mute);font-size:15px;margin-top:10px}
 @media(max-width:820px){.proj{grid-template-columns:minmax(0,1fr)}.flow{border-inline-start:0;border-top:1px solid var(--line)}}
 </style>
 <section id="projects"><div class="w">
 <h2>Open-source work</h2>
+<figure class="vid">
+<video controls preload="metadata" playsinline poster="tpm-playbook-overview.jpg" aria-label="TPM Playbook: 3-minute overview video">
+<source src="tpm-playbook-overview.mp4" type="video/mp4">
+</video>
+<figcaption>TPM Playbook in 3 minutes: what's inside, how the work back plan works, and how to use the skills with Claude.</figcaption>
+</figure>
 <article class="proj">
 <div class="txt">
 <p class="tag">GitHub · MIT licensed</p>
